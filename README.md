@@ -22,7 +22,7 @@ pnpm build && pnpm start
 
 一键：**在仓库根**执行 `./scripts/moyu-web-prod-local.sh`（无构建则先 `install` + `build`，已有 `.next/BUILD_ID` 则跳过构建直接 `start`）。强制重建：`MOYU_FORCE_BUILD=1 ./scripts/moyu-web-prod-local.sh`。
 
-Agent 技能说明见仓库根目录 **`skills/moyu-web-local-run/SKILL.md`**（可选：复制或链接到 `.cursor/skills/moyu-web-local-run/` 供 Cursor 默认加载）。
+自动化助手可用的技能说明见仓库根目录 **`skills/moyu-web-local-run/SKILL.md`**（若你的工具支持项目内 Skill，可按其文档复制或链接到对应技能目录）。
 
 ## 验证
 
