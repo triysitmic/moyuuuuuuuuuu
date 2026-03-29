@@ -64,7 +64,7 @@
 
 - [x] T006
 - [x] T007
-- [ ] T008
+- [x] T008
 
 ### Implementation sketch
 
