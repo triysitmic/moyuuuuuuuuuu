@@ -2,7 +2,8 @@
 work_package_id: WP03
 title: 国内与社区来源适配器
 lane: planned
-dependencies: []
+dependencies:
+- WP01
 requirement_refs:
 - FR-001
 - FR-002

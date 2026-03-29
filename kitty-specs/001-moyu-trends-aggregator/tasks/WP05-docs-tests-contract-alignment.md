@@ -2,7 +2,8 @@
 work_package_id: WP05
 title: 文档、测试与契约对齐
 lane: planned
-dependencies: []
+dependencies:
+- WP04
 requirement_refs:
 - FR-010
 planning_base_branch: main

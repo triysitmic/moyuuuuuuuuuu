@@ -2,7 +2,8 @@
 work_package_id: WP02
 title: Hacker News、GitHub、RSS（掘金/36氪/虎嗅）
 lane: planned
-dependencies: []
+dependencies:
+- WP01
 requirement_refs:
 - FR-011
 - FR-012

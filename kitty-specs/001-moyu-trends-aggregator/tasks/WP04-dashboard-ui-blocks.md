@@ -2,7 +2,9 @@
 work_package_id: WP04
 title: 仪表盘 UI（分块、刷新、外链）
 lane: planned
-dependencies: []
+dependencies:
+- WP02
+- WP03
 requirement_refs:
 - FR-006
 - FR-007
