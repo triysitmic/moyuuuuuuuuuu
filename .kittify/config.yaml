@@ -1,0 +1,13 @@
+vcs:
+  type: git
+agents:
+  available:
+  - cursor
+  selection:
+    preferred_implementer:
+    preferred_reviewer:
+  auto_commit: true
+project:
+  uuid: c89abb93-f2eb-4242-9b9a-29bc897cd202
+  slug: moyuuuuuuuuuu
+  node_id: 147a0f23c6c9
