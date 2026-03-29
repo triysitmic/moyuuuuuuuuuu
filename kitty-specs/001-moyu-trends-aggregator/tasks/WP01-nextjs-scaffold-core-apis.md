@@ -1,7 +1,7 @@
 ---
 work_package_id: WP01
 title: Next.js 骨架与聚合 API 核心
-lane: "doing"
+lane: "for_review"
 dependencies: []
 requirement_refs:
 - FR-007
@@ -13,8 +13,8 @@ base_branch: main
 base_commit: f345856f782bf35a9bfb9e5f70d15d9a3aa4c23c
 created_at: '2026-03-29T15:26:36.103712+00:00'
 subtasks: [T001, T002, T003, T004, T005, T006, T007]
-shell_pid: "56677"
-agent: "cursor"
+agent: cursor
+shell_pid: '56677'
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -185,3 +185,4 @@ spec-kitty implement WP01
 ## Activity Log
 
 - 2026-03-29T15:30:29Z – cursor – shell_pid=56677 – lane=doing – Assigned agent via workflow command
+- 2026-03-29T15:44:10Z – cursor – shell_pid=56677 – lane=for_review – Ready for review: Next.js + /api/feed + cache/ratelimit

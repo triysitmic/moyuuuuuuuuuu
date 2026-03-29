@@ -132,3 +132,8 @@
 ## MVP 建议
 
 完成 **WP01 → WP02（HN+GitHub 最小）→ WP04（仅展示已通来源）** 即可演示；全量五国内源在 WP03 迭代。
+
+<!-- status-model:start -->
+## Canonical Status (Generated)
+- WP01: for_review
+<!-- status-model:end -->
