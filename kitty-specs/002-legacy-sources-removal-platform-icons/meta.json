@@ -1,11 +1,23 @@
 {
+  "acceptance_history": [
+    {
+      "acceptance_mode": "pr",
+      "accepted_at": "2026-03-29T17:52:54.998159+00:00",
+      "accepted_by": "zhengyanda",
+      "accepted_from_commit": "5ef3ece2832a84dac572910a21c7f78c8fb86e43"
+    }
+  ],
+  "acceptance_mode": "pr",
+  "accepted_at": "2026-03-29T17:52:54.998159+00:00",
+  "accepted_by": "zhengyanda",
+  "accepted_from_commit": "5ef3ece2832a84dac572910a21c7f78c8fb86e43",
   "created_at": "2026-03-29T17:41:10.423818+00:00",
   "feature_number": "002",
   "feature_slug": "002-legacy-sources-removal-platform-icons",
-  "slug": "legacy-sources-removal-platform-icons",
   "friendly_name": "Legacy Source Removal and Platform Icons",
   "mission": "software-dev",
+  "slug": "legacy-sources-removal-platform-icons",
+  "source_description": "移除 NGA、虎嗅、V2EX 相关调用与展示；为保留平台增加统一视觉体系下的平台标识（非官方 Logo 主视觉），提升辨识度。",
   "target_branch": "main",
-  "vcs": "git",
-  "source_description": "移除 NGA、虎嗅、V2EX 相关调用与展示；为保留平台增加统一视觉体系下的平台标识（非官方 Logo 主视觉），提升辨识度。"
+  "vcs": "git"
 }
