@@ -1,7 +1,7 @@
 ---
 work_package_id: WP02
 title: 统一平台标识 UI
-lane: "approved"
+lane: "done"
 dependencies:
 - WP01
 requirement_refs:
@@ -25,8 +25,8 @@ subtasks:
 - T007
 - T008
 shell_pid: '82053'
-reviewed_by: "triysitmic"
 review_status: "approved"
+reviewed_by: "triysitmic"
 history:
 - timestamp: '2026-03-29T17:48:00Z'
   lane: planned
@@ -78,3 +78,4 @@ spec-kitty implement WP02 --base WP01 --feature 002-legacy-sources-removal-platf
 
 - 2026-03-29T17:50:21Z – unknown – shell_pid=82053 – lane=for_review – Moved to for_review
 - 2026-03-29T17:50:21Z – unknown – shell_pid=82053 – lane=approved – Moved to approved
+- 2026-03-29T17:52:17Z – unknown – shell_pid=82053 – lane=done – Moved to done
