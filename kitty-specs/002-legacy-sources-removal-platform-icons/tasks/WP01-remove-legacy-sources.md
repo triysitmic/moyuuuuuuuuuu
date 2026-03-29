@@ -1,7 +1,7 @@
 ---
 work_package_id: WP01
 title: 移除 NGA / 虎嗅 / V2EX
-lane: "doing"
+lane: "for_review"
 dependencies: []
 requirement_refs:
 - FR-001
@@ -21,7 +21,7 @@ subtasks:
 - T003
 - T004
 - T005
-shell_pid: "80190"
+shell_pid: '80190'
 history:
 - timestamp: '2026-03-29T17:48:00Z'
   lane: planned
@@ -78,3 +78,7 @@ spec-kitty implement WP01 --feature 002-legacy-sources-removal-platform-icons --
 ## Reviewer notes
 
 对照 spec 成功标准「移除完整性」三项检查。
+
+## Activity Log
+
+- 2026-03-29T17:49:18Z – unknown – shell_pid=80190 – lane=for_review – Moved to for_review

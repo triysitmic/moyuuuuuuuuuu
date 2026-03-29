@@ -91,3 +91,8 @@
 | FR-004～FR-007 | WP02 |
 | NFR-001～NFR-004 | WP02 |
 | C-001～C-003 | WP01, WP02 |
+
+<!-- status-model:start -->
+## Canonical Status (Generated)
+- WP01: for_review
+<!-- status-model:end -->
