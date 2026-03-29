@@ -1,7 +1,7 @@
 ---
 work_package_id: WP02
 title: 统一平台标识 UI
-lane: "doing"
+lane: "for_review"
 dependencies:
 - WP01
 requirement_refs:
@@ -24,7 +24,7 @@ subtasks:
 - T006
 - T007
 - T008
-shell_pid: "82053"
+shell_pid: '82053'
 history:
 - timestamp: '2026-03-29T17:48:00Z'
   lane: planned
@@ -71,3 +71,7 @@ spec-kitty implement WP02 --base WP01 --feature 002-legacy-sources-removal-platf
 ## Reviewer notes
 
 对照 FR-006（非商标主视觉）。
+
+## Activity Log
+
+- 2026-03-29T17:50:21Z – unknown – shell_pid=82053 – lane=for_review – Moved to for_review
