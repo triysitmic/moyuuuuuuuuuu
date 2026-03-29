@@ -1,15 +1,15 @@
 {
-  "event_count": 5,
+  "event_count": 7,
   "feature_slug": "001-moyu-trends-aggregator",
-  "last_event_id": "01KMX4BND3HHZCW3KTSSPZDEEY",
-  "materialized_at": "2026-03-29T15:45:48.451868+00:00",
+  "last_event_id": "01KMX51EYZYVZ0KMJV8FCTFCFH",
+  "materialized_at": "2026-03-29T15:57:42.751878+00:00",
   "summary": {
     "approved": 1,
     "blocked": 0,
     "canceled": 0,
     "claimed": 0,
     "done": 0,
-    "for_review": 0,
+    "for_review": 1,
     "in_progress": 0,
     "planned": 0
   },
@@ -20,6 +20,13 @@
       "lane": "approved",
       "last_event_id": "01KMX4BND3HHZCW3KTSSPZDEEY",
       "last_transition_at": "2026-03-29T15:45:48.451734+00:00"
+    },
+    "WP02": {
+      "actor": "user",
+      "force_count": 1,
+      "lane": "for_review",
+      "last_event_id": "01KMX51EYZYVZ0KMJV8FCTFCFH",
+      "last_transition_at": "2026-03-29T15:57:42.751742+00:00"
     }
   }
 }
