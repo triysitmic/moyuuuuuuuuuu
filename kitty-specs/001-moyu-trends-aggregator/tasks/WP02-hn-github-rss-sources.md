@@ -1,7 +1,7 @@
 ---
 work_package_id: WP02
 title: Hacker News、GitHub、RSS（掘金/36氪/虎嗅）
-lane: "approved"
+lane: done
 dependencies:
 - WP01
 requirement_refs:
@@ -19,8 +19,8 @@ created_at: '2026-03-29T15:48:09.577528+00:00'
 subtasks: [T008, T009, T010, T011, T012]
 agent: cursor
 shell_pid: '77128'
-reviewed_by: "triysitmic"
-review_status: "approved"
+review_status: approved
+reviewed_by: triysitmic
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created

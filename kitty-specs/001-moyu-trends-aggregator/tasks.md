@@ -136,7 +136,7 @@
 <!-- status-model:start -->
 ## Canonical Status (Generated)
 - WP01: approved
-- WP02: approved
+- WP02: done
 - WP03: approved
 - WP04: approved
 - WP05: approved
