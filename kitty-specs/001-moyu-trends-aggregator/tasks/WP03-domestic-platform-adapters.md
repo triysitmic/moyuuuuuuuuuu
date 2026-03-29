@@ -1,7 +1,7 @@
 ---
 work_package_id: WP03
 title: 国内与社区来源适配器
-lane: "doing"
+lane: "approved"
 dependencies:
 - WP01
 requirement_refs:
@@ -17,7 +17,9 @@ base_branch: 001-moyu-trends-aggregator-WP01
 base_commit: 9e6cd7c29e11f09a34b900eac23cba70ab718bce
 created_at: '2026-03-29T15:48:18.285555+00:00'
 subtasks: [T013, T014, T015, T016, T017]
-shell_pid: "65206"
+shell_pid: '65206'
+reviewed_by: "triysitmic"
+review_status: "approved"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -73,3 +75,7 @@ spec-kitty implement WP03 --base WP01
 ## Reviewer guidance
 
 重点审 **ToS 与频率**：每个 adapter 内注释数据来源与风险等级。
+
+## Activity Log
+
+- 2026-03-29T15:57:50Z – unknown – shell_pid=65206 – lane=approved – Review passed: five adapters and shared HTTP helper; JSON-first endpoints; NGA returns block-level login-wall error; AS-02 satisfied via per-block fetch and Promise.all.
