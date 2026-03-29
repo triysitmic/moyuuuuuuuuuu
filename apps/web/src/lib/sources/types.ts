@@ -35,7 +35,8 @@ export interface SourceConfig {
   enabled: boolean;
   minIntervalMs: number;
   cacheTtlMs: number;
-  /** Stub in WP01 — real adapters in WP02/WP03 */
+  /** 说明数据来源（如 GitHub 与网页 Trending 差异） */
+  dataSourceNote?: string;
   fetchItems: () => Promise<TrendItem[]>;
 }
 
