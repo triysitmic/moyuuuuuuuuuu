@@ -62,7 +62,7 @@
 
 ### Included Subtasks
 
-- [ ] T006
+- [x] T006
 - [ ] T007
 - [ ] T008
 
