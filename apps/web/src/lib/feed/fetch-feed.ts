@@ -31,6 +31,10 @@ function normalizeItems(raw: unknown[]): import("@/lib/sources/types").TrendItem
   return out;
 }
 
+function note(cfg: (typeof SOURCE_REGISTRY)[number]): string | undefined {
+  return cfg.dataSourceNote;
+}
+
 async function fetchOneBlock(
   cfg: (typeof SOURCE_REGISTRY)[number],
   forceRefresh: boolean,
@@ -40,6 +44,7 @@ async function fetchOneBlock(
     displayName: cfg.displayName,
     status: "loading",
     items: [],
+    dataSourceNote: note(cfg) ?? null,
   };
 
   if (!cfg.enabled) {
