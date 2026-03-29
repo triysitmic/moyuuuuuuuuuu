@@ -1,7 +1,7 @@
 ---
 work_package_id: WP04
 title: 仪表盘 UI（分块、刷新、外链）
-lane: "doing"
+lane: "approved"
 dependencies:
 - WP02
 - WP03
@@ -17,7 +17,9 @@ base_branch: 001-moyu-trends-aggregator-WP03
 base_commit: 788c0081fab2c6a880f6573630f1370dd10e5931
 created_at: '2026-03-29T15:58:13.790936+00:00'
 subtasks: [T018, T019, T020, T021, T022]
-shell_pid: "76474"
+shell_pid: '76474'
+reviewed_by: "triysitmic"
+review_status: "approved"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -116,3 +118,7 @@ spec-kitty implement WP04 --base main
 ## Reviewer guidance
 
 扫一眼 **无障碍**：按钮 `aria-busy`、焦点可见。
+
+## Activity Log
+
+- 2026-03-29T16:02:30Z – unknown – shell_pid=76474 – lane=approved – Review passed: grid dashboard + TrendBlock states; GET /api/feed with JSON validation; debounced global/block refresh and nextAllowedAt UI; safe external links and a11y on refresh controls.
