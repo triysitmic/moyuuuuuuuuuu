@@ -1,7 +1,7 @@
 ---
 work_package_id: WP04
 title: 仪表盘 UI（分块、刷新、外链）
-lane: planned
+lane: "doing"
 dependencies:
 - WP02
 - WP03
@@ -13,7 +13,11 @@ requirement_refs:
 planning_base_branch: main
 merge_target_branch: main
 branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
+base_branch: 001-moyu-trends-aggregator-WP03
+base_commit: 788c0081fab2c6a880f6573630f1370dd10e5931
+created_at: '2026-03-29T15:58:13.790936+00:00'
 subtasks: [T018, T019, T020, T021, T022]
+shell_pid: "76474"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
