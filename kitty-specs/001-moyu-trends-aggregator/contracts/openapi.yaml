@@ -1,11 +1,10 @@
 openapi: 3.0.3
 info:
   title: Moyu Trends Aggregator API
-  version: 0.1.1
+  version: 0.1.0
   description: |
     BFF API for the local hot-trends dashboard. All routes are intended for
     same-origin use on localhost unless explicitly configured otherwise.
-    v0.1.1: BlockState.items marked required to match server responses.
 
 servers:
   - url: http://127.0.0.1:3000
@@ -113,7 +112,6 @@ components:
         - sourceId
         - displayName
         - status
-        - items
       properties:
         sourceId:
           type: string
