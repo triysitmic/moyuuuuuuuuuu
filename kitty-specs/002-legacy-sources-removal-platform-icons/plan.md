@@ -77,7 +77,7 @@ apps/web/
 ### Phase 0: Outline & Research
 
 - 产出见 [research.md](./research.md)：移除范围、平台标识实现方式（内联 SVG + 设计 token）、与 a11y（`aria-hidden` + 可见标题）结论。
-- **无** 未解决的 `[NEEDS CLARIFICATION]`。
+- **无** 待澄清项（规格中无未决澄清标记）。
 
 ### Phase 1: Design & Contracts
 

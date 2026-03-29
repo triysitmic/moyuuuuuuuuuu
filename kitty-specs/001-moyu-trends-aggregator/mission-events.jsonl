@@ -1,0 +1,2 @@
+{"mission": "software-dev", "payload": {"action": null, "agent": "cursor", "decision_kind": "terminal", "mission_state": "done", "result_input": "success", "wp_id": null}, "timestamp": "2026-03-29T17:38:41.463704+00:00", "type": "MissionNextInvoked"}
+{"mission": "software-dev", "payload": {"action": null, "agent": "cursor", "decision_kind": "terminal", "mission_state": "done", "result_input": "success", "wp_id": null}, "timestamp": "2026-03-29T17:41:09.583960+00:00", "type": "MissionNextInvoked"}
