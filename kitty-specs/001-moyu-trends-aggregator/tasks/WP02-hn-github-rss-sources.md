@@ -1,7 +1,7 @@
 ---
 work_package_id: WP02
 title: Hacker News、GitHub、RSS（掘金/36氪/虎嗅）
-lane: "doing"
+lane: "approved"
 dependencies:
 - WP01
 requirement_refs:
@@ -17,8 +17,10 @@ base_branch: 001-moyu-trends-aggregator-WP01
 base_commit: 9e6cd7c29e11f09a34b900eac23cba70ab718bce
 created_at: '2026-03-29T15:48:09.577528+00:00'
 subtasks: [T008, T009, T010, T011, T012]
-agent: "cursor"
-shell_pid: "77128"
+agent: cursor
+shell_pid: '77128'
+reviewed_by: "triysitmic"
+review_status: "approved"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -125,3 +127,4 @@ spec-kitty implement WP02 --base WP01
 - 2026-03-29T15:48:12Z – cursor – shell_pid=65021 – lane=doing – Assigned agent via workflow command
 - 2026-03-29T15:57:42Z – cursor – shell_pid=65021 – lane=for_review – Ready: HN Firebase, GitHub search API, RSS (juejin/36kr/huxiu)
 - 2026-03-29T15:58:41Z – cursor – shell_pid=77128 – lane=doing – Started review via workflow command
+- 2026-03-29T15:58:47Z – cursor – shell_pid=77128 – lane=approved – Review passed: HN Firebase + GitHub search + RSS with UA/timeout; dataSourceNote for GitHub; FR-011–015
