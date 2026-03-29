@@ -63,7 +63,7 @@
 ### Included Subtasks
 
 - [x] T006
-- [ ] T007
+- [x] T007
 - [ ] T008
 
 ### Implementation sketch
