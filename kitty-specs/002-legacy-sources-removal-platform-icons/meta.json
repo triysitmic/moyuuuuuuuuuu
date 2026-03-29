@@ -1,6 +1,8 @@
 {
+  "accept_commit": "d6cc95e7feb2564cc6c9f7266309b3958820e674",
   "acceptance_history": [
     {
+      "accept_commit": "d6cc95e7feb2564cc6c9f7266309b3958820e674",
       "acceptance_mode": "pr",
       "accepted_at": "2026-03-29T17:52:54.998159+00:00",
       "accepted_by": "zhengyanda",
