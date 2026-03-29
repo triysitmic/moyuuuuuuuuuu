@@ -1,9 +1,8 @@
 ---
 work_package_id: WP05
 title: 文档、测试与契约对齐
-lane: "approved"
-dependencies:
-- WP04
+lane: approved
+dependencies: []
 requirement_refs:
 - FR-010
 planning_base_branch: main
@@ -15,8 +14,8 @@ created_at: '2026-03-29T16:05:05.929658+00:00'
 subtasks: [T023, T024, T025]
 agent: cursor
 shell_pid: '11826'
-reviewed_by: "triysitmic"
-review_status: "approved"
+review_status: approved
+reviewed_by: triysitmic
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created

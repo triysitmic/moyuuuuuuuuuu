@@ -1,25 +1,24 @@
 ---
 work_package_id: WP04
-title: 仪表盘 UI（分块、刷新、外链）
-lane: "approved"
-dependencies:
-- WP02
-- WP03
+title: 仪表盘 UI（分块、平台图标、刷新、外链）
+lane: approved
+dependencies: []
 requirement_refs:
 - FR-006
 - FR-007
 - FR-008
 - FR-009
+- FR-016
 planning_base_branch: main
 merge_target_branch: main
 branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
 base_branch: 001-moyu-trends-aggregator-WP03
 base_commit: 788c0081fab2c6a880f6573630f1370dd10e5931
 created_at: '2026-03-29T15:58:13.790936+00:00'
-subtasks: [T018, T019, T020, T021, T022]
+subtasks: [T017, T018, T019, T020, T021, T022]
 shell_pid: '76474'
-reviewed_by: "triysitmic"
-review_status: "approved"
+review_status: approved
+reviewed_by: triysitmic
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -31,7 +30,7 @@ feature_slug: 001-moyu-trends-aggregator
 
 ## Objective
 
-实现 **FR-006、FR-007、FR-008、FR-009**：分块布局、美观简洁、刷新反馈、外链新标签、错误/空态。消费 `GET /api/feed` JSON。
+实现 **FR-006、FR-007、FR-008、FR-009、FR-016**：分块布局、**区块标题区平台图标**、美观简洁、刷新反馈、外链新标签、错误/空态。消费 `GET /api/feed` JSON。
 
 ## Implementation command
 
@@ -49,7 +48,7 @@ spec-kitty implement WP04 --base main
 
 ---
 
-## T018 — 布局与全局样式
+## T017 — 布局与全局样式
 
 **Purpose**：FR-006。
 
@@ -61,16 +60,29 @@ spec-kitty implement WP04 --base main
 
 ---
 
-## T019 — TrendBlock 组件
+## T018 — TrendBlock 组件（含平台图标）
 
-**Purpose**：单块展示。
+**Purpose**：单块展示 + **FR-016**。
 
 **Steps**：
-1. Props：`block: BlockState`、`onRefresh?: () => void`。
-2. 状态：`loading` / `ok` / `error` / `empty` 不同 UI。
-3. 列表项：标题链接 + 可选 rank/heat。
+1. Props：`block: BlockState`、`onRefresh?: () => void`、`sourceId`（或与 block 绑定）用于图标解析。
+2. 标题行：**图标 + 来源名称**；图标与 `sourceId` 一一对应、可辨识。
+3. 状态：`loading` / `ok` / `error` / `empty` 不同 UI。
+4. 列表项：标题链接 + 可选 rank/heat。
 
-**Validation**：mock 数据可 Story 或硬编码测试。
+**Validation**：mock 数据可 Story 或硬编码测试；多区块并列时可凭图标区分来源。
+
+---
+
+## T019 — 平台图标资源
+
+**Purpose**：FR-016（资源与映射）。
+
+**Steps**：
+1. 在 `public/icons/` 或组件内联 SVG 维护各启用 `sourceId` 的图标；统一尺寸与对齐基线。
+2. 导出 `getSourceIcon(sourceId)`（或等价映射），避免在列表项重复加载逻辑。
+
+**Validation**：新增来源时只需扩展映射与资源文件。
 
 ---
 

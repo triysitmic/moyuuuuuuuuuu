@@ -127,7 +127,7 @@ spec-kitty implement WP01
 
 **Steps**：
 1. `lib/sources/registry.ts`：导出 `SOURCE_REGISTRY` 数组与 `getSourceConfig(id)`。
-2. 覆盖 spec 中 10 个区块 id（命名一致、小写短横线）：如 `weibo`, `zhihu`, `nga`, `bilibili`, `v2ex`, `juejin`, `github`, `hn`, `36kr`, `huxiu`（示例，以实际为准）。
+2. 覆盖 spec 中**当前启用**的区块 id（命名一致、小写短横线）：如 `weibo`, `zhihu`, `bilibili`, `juejin`, `github`, `hn`, `36kr`（**不含** `nga`, `v2ex`, `huxiu`，与 spec 修订一致）。
 3. 每个来源关联 `adapter` 懒加载函数（动态 import 可选）。
 
 **Validation**：

@@ -1,15 +1,13 @@
 ---
 work_package_id: WP02
-title: Hacker News、GitHub、RSS（掘金/36氪/虎嗅）
+title: Hacker News、GitHub、RSS（掘金/36氪）
 lane: done
-dependencies:
-- WP01
+dependencies: []
 requirement_refs:
 - FR-011
 - FR-012
 - FR-013
 - FR-014
-- FR-015
 planning_base_branch: main
 merge_target_branch: main
 branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
@@ -32,7 +30,7 @@ feature_slug: 001-moyu-trends-aggregator
 
 ## Objective
 
-实现三类**稳定通道**适配器并接入 registry 与 `/api/feed`：**Hacker News 官方 Firebase API**、**GitHub 官方 REST API（Trending 语义近似）**、**通用 RSS**（掘金 / 36氪 / 虎嗅）。满足 FR-011～FR-015 与 C-005、C-006。
+实现三类**稳定通道**适配器并接入 registry 与 `/api/feed`：**Hacker News 官方 Firebase API**、**GitHub 官方 REST API（Trending 语义近似）**、**通用 RSS**（掘金 / 36氪；**不含虎嗅**，与 spec 修订一致）。满足 FR-011～FR-014 与 C-005、C-006。
 
 ## Implementation command
 
@@ -78,7 +76,7 @@ spec-kitty implement WP02 --base WP01
 
 ## T010 — RSS 通用模块
 
-**Purpose**：支撑 FR-014、FR-015、FR-011（Feed 路径）。
+**Purpose**：支撑 FR-014、FR-011（Feed 路径）。
 
 **Steps**：
 1. 使用 `rss-parser`（或同类）解析 `title`, `link`, `pubDate`。
@@ -91,13 +89,14 @@ spec-kitty implement WP02 --base WP01
 
 ## T011 — 配置 RSS URL
 
-**Purpose**：掘金、36氪、虎嗅接入 registry。
+**Purpose**：**掘金、36氪** 接入 registry（**不配置虎嗅**）。
 
 **Steps**：
 1. 在 `registry` 或 `config/feeds.ts` 中集中维护 URL 常量；注释来源与最后验证日期。
 2. 若某 URL 失效，区块显示「Feed 不可用」而非崩溃。
+3. 移除或勿添加任何「虎嗅」Feed 与 `huxiu` source id。
 
-**Validation**：至少一个 Feed 在开发环境可解析（视网络而定）。
+**Validation**：掘金或 36氪 至少一个在开发环境可解析（视网络而定）。
 
 ---
 
@@ -106,16 +105,16 @@ spec-kitty implement WP02 --base WP01
 **Purpose**：T008～T011 与 orchestrator 打通。
 
 **Steps**：
-1. 在 `registry` 将 `hn`, `github`, `juejin`, `36kr`, `huxiu` 指向真实 adapter。
-2. 调用 `GET /api/feed`，确认五块均有合理 `BlockState`（`ok` 或 `error`）。
+1. 在 `registry` 将 `hn`, `github`, `juejin`, `36kr` 等指向真实 adapter（**不含 `huxiu`**）。
+2. 调用 `GET /api/feed`，确认上述 RSS/HN/GitHub 区块均有合理 `BlockState`（`ok` 或 `error`）。
 
-**Validation**：`curl`/浏览器看到 JSON 含多区块。
+**Validation**：`curl`/浏览器看到 JSON 含对应区块。
 
 ---
 
 ## Definition of Done
 
-- [ ] FR-011～FR-015 中本 WP 覆盖部分在行为上可验收（GitHub 注记、RSS 降级）。
+- [ ] FR-011～FR-014 中本 WP 覆盖部分在行为上可验收（GitHub 注记、RSS 降级；**不含虎嗅**）。
 - [ ] 无单源导致 500。
 
 ## Reviewer guidance
