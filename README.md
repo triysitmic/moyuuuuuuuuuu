@@ -20,6 +20,10 @@ cd apps/web
 pnpm build && pnpm start
 ```
 
+一键：**在仓库根**执行 `./scripts/moyu-web-prod-local.sh`（无构建则先 `install` + `build`，已有 `.next/BUILD_ID` 则跳过构建直接 `start`）。强制重建：`MOYU_FORCE_BUILD=1 ./scripts/moyu-web-prod-local.sh`。
+
+Agent 技能说明见仓库根目录 **`skills/moyu-web-local-run/SKILL.md`**（可选：复制或链接到 `.cursor/skills/moyu-web-local-run/` 供 Cursor 默认加载）。
+
 ## 验证
 
 - `GET /api/health` → `200`，JSON 含 `status`、`time`
