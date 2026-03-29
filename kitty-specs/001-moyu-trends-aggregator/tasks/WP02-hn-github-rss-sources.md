@@ -17,7 +17,8 @@ base_branch: 001-moyu-trends-aggregator-WP01
 base_commit: 9e6cd7c29e11f09a34b900eac23cba70ab718bce
 created_at: '2026-03-29T15:48:09.577528+00:00'
 subtasks: [T008, T009, T010, T011, T012]
-shell_pid: "64867"
+shell_pid: "65021"
+agent: "cursor"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -118,3 +119,7 @@ spec-kitty implement WP02 --base WP01
 ## Reviewer guidance
 
 核对 **Octokit** 速率与 **User-Agent**；禁止硬编码泄露 Token。
+
+## Activity Log
+
+- 2026-03-29T15:48:12Z – cursor – shell_pid=65021 – lane=doing – Assigned agent via workflow command
