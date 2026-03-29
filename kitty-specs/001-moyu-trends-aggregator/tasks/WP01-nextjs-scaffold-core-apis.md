@@ -13,7 +13,8 @@ base_branch: main
 base_commit: f345856f782bf35a9bfb9e5f70d15d9a3aa4c23c
 created_at: '2026-03-29T15:26:36.103712+00:00'
 subtasks: [T001, T002, T003, T004, T005, T006, T007]
-shell_pid: "55787"
+shell_pid: "56677"
+agent: "cursor"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -180,3 +181,7 @@ spec-kitty implement WP01
 ## Reviewer guidance
 
 重点查：频控与缓存是否**每来源隔离**；`/api/feed` 是否**绝不**因单源未捕获异常而 500 全页。
+
+## Activity Log
+
+- 2026-03-29T15:30:29Z – cursor – shell_pid=56677 – lane=doing – Assigned agent via workflow command
