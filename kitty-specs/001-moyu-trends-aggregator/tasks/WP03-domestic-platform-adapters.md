@@ -1,7 +1,7 @@
 ---
 work_package_id: WP03
 title: 国内与社区来源适配器
-lane: planned
+lane: "doing"
 dependencies:
 - WP01
 requirement_refs:
@@ -13,7 +13,11 @@ requirement_refs:
 planning_base_branch: main
 merge_target_branch: main
 branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
+base_branch: 001-moyu-trends-aggregator-WP01
+base_commit: 9e6cd7c29e11f09a34b900eac23cba70ab718bce
+created_at: '2026-03-29T15:48:18.285555+00:00'
 subtasks: [T013, T014, T015, T016, T017]
+shell_pid: "65206"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
