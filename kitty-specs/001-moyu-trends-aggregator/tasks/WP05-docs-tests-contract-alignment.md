@@ -1,7 +1,7 @@
 ---
 work_package_id: WP05
 title: 文档、测试与契约对齐
-lane: "doing"
+lane: "approved"
 dependencies:
 - WP04
 requirement_refs:
@@ -13,8 +13,10 @@ base_branch: 001-moyu-trends-aggregator-WP04
 base_commit: f3a7e22039e85d04104f94720e6a95913c2888a8
 created_at: '2026-03-29T16:05:05.929658+00:00'
 subtasks: [T023, T024, T025]
-shell_pid: "11826"
-agent: "cursor"
+agent: cursor
+shell_pid: '11826'
+reviewed_by: "triysitmic"
+review_status: "approved"
 history:
 - at: '2026-03-29T15:22:12Z'
   action: created
@@ -86,3 +88,4 @@ spec-kitty implement WP05 --base WP04
 
 - 2026-03-29T16:35:39Z – unknown – shell_pid=83864 – lane=for_review – Implementation complete: README, .env.example, Vitest; OpenAPI alignment applied on main branch separately from WP code branch.
 - 2026-03-29T16:36:19Z – cursor – shell_pid=11826 – lane=doing – Started review via workflow command
+- 2026-03-29T16:36:45Z – cursor – shell_pid=11826 – lane=approved – Review passed: README quickstart + .env.example (no secrets); Vitest for ttl-cache and rate limiter; OpenAPI v0.1.1 committed on main.
