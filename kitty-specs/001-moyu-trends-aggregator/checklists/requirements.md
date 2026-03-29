@@ -36,6 +36,7 @@
 ## Validation Notes
 
 - **2026-03-29**: Spec reviewed against checklist; all items pass. Ready for `/spec-kitty.plan`.
+- **2026-03-29 (amendment)**: 增加 FR-011～FR-015（掘金、GitHub、HN、36氪、虎嗅）与 C-005～C-006、NFR-002～NFR-010 频控与反风控条款；重新核对 ID 唯一性与可测性，仍通过。
 
 ## Notes
 

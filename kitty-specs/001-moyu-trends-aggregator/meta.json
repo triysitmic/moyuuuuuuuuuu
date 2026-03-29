@@ -7,5 +7,5 @@
   "mission": "software-dev",
   "target_branch": "main",
   "vcs": "git",
-  "source_description": "聚合微博、知乎、NGA、哔哩哔哩、V2EX 等公开热榜，分块展示，本地简易部署，注重风控与安全。"
+  "source_description": "聚合微博、知乎、NGA、哔哩哔哩、V2EX、掘金、GitHub、Hacker News、36氪、虎嗅等；稳定数据源优先，频控与反风控，本地简易部署。"
 }
