@@ -1,0 +1,174 @@
+openapi: 3.0.3
+info:
+  title: Moyu Trends Aggregator API
+  version: 0.1.0
+  description: |
+    BFF API for the local hot-trends dashboard. All routes are intended for
+    same-origin use on localhost unless explicitly configured otherwise.
+
+servers:
+  - url: http://127.0.0.1:3000
+    description: Local default (Next.js dev)
+
+paths:
+  /api/health:
+    get:
+      summary: Liveness probe
+      operationId: getHealth
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                  time:
+                    type: string
+                    format: date-time
+
+  /api/feed:
+    get:
+      summary: Aggregated feed for all enabled blocks
+      operationId: getFeed
+      parameters:
+        - name: refresh
+          in: query
+          description: If true, attempt refresh where allowed by rate limits
+          schema:
+            type: boolean
+            default: false
+      responses:
+        '200':
+          description: Block list with items or per-block errors
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FeedResponse'
+        '429':
+          description: Global or per-source cooldown; client should retry after Retry-After
+          headers:
+            Retry-After:
+              schema:
+                type: integer
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+
+  /api/feed/{sourceId}:
+    get:
+      summary: Single block feed
+      operationId: getFeedBySource
+      parameters:
+        - name: sourceId
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: refresh
+          in: query
+          schema:
+            type: boolean
+            default: false
+      responses:
+        '200':
+          description: One block
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BlockState'
+        '404':
+          description: Unknown source id
+        '429':
+          description: Cooldown active
+          headers:
+            Retry-After:
+              schema:
+                type: integer
+
+components:
+  schemas:
+    FeedResponse:
+      type: object
+      required:
+        - blocks
+        - generatedAt
+      properties:
+        generatedAt:
+          type: string
+          format: date-time
+        blocks:
+          type: array
+          items:
+            $ref: '#/components/schemas/BlockState'
+
+    BlockState:
+      type: object
+      required:
+        - sourceId
+        - displayName
+        - status
+      properties:
+        sourceId:
+          type: string
+        displayName:
+          type: string
+        status:
+          type: string
+          enum: [idle, loading, ok, error, empty]
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/TrendItem'
+        errorMessage:
+          type: string
+          nullable: true
+        refreshedAt:
+          type: string
+          format: date-time
+          nullable: true
+        nextAllowedAt:
+          type: string
+          format: date-time
+          nullable: true
+        dataSourceNote:
+          type: string
+          nullable: true
+          description: e.g. GitHub API vs web Trending disclaimer
+
+    TrendItem:
+      type: object
+      required:
+        - id
+        - title
+        - url
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        url:
+          type: string
+          format: uri
+        rank:
+          type: integer
+          nullable: true
+        heat:
+          type: string
+          nullable: true
+        publishedAt:
+          type: string
+          format: date-time
+          nullable: true
+
+    ErrorBody:
+      type: object
+      properties:
+        error:
+          type: string
+        retryAfterSeconds:
+          type: integer
