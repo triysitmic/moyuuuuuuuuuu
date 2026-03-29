@@ -31,7 +31,7 @@
 - [x] T001
 - [x] T002
 - [x] T003
-- [ ] T004
+- [x] T004
 - [ ] T005
 
 ### Implementation sketch
