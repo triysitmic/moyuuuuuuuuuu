@@ -1,14 +1,14 @@
 {
-  "event_count": 6,
+  "event_count": 7,
   "feature_slug": "002-legacy-sources-removal-platform-icons",
-  "last_event_id": "01KMXBFQFJNRT6TM8E2XFFZ5B2",
-  "materialized_at": "2026-03-29T17:50:21.682754+00:00",
+  "last_event_id": "01KMXBK8C3HQAYFG60FSX5XG11",
+  "materialized_at": "2026-03-29T17:52:17.284061+00:00",
   "summary": {
-    "approved": 2,
+    "approved": 1,
     "blocked": 0,
     "canceled": 0,
     "claimed": 0,
-    "done": 0,
+    "done": 1,
     "for_review": 0,
     "in_progress": 0,
     "planned": 0
@@ -16,10 +16,10 @@
   "work_packages": {
     "WP01": {
       "actor": "user",
-      "force_count": 1,
-      "lane": "approved",
-      "last_event_id": "01KMXBDXD6P46KPKDV5RBSKCMQ",
-      "last_transition_at": "2026-03-29T17:49:22.214718+00:00"
+      "force_count": 2,
+      "lane": "done",
+      "last_event_id": "01KMXBK8C3HQAYFG60FSX5XG11",
+      "last_transition_at": "2026-03-29T17:52:17.283877+00:00"
     },
     "WP02": {
       "actor": "user",
