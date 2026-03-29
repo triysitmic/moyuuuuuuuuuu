@@ -8,7 +8,7 @@ requirement_refs:
 - FR-010
 planning_base_branch: main
 merge_target_branch: main
-branch_strategy: Planning on main; implement worktree may use WP01 as base. Completed changes merge to main.
+branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
 subtasks: [T001, T002, T003, T004, T005, T006, T007]
 history:
 - at: '2026-03-29T15:22:12Z'

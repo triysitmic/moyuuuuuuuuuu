@@ -2,7 +2,7 @@
 work_package_id: WP03
 title: 国内与社区来源适配器
 lane: planned
-dependencies: [WP01]
+dependencies: []
 requirement_refs:
 - FR-001
 - FR-002
@@ -11,7 +11,7 @@ requirement_refs:
 - FR-005
 planning_base_branch: main
 merge_target_branch: main
-branch_strategy: Implement after WP01; can parallel WP02; merge before WP04.
+branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
 subtasks: [T013, T014, T015, T016, T017]
 history:
 - at: '2026-03-29T15:22:12Z'

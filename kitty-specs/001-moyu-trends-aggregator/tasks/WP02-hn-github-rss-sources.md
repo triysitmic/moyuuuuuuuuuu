@@ -2,7 +2,7 @@
 work_package_id: WP02
 title: Hacker News、GitHub、RSS（掘金/36氪/虎嗅）
 lane: planned
-dependencies: [WP01]
+dependencies: []
 requirement_refs:
 - FR-011
 - FR-012
@@ -11,7 +11,7 @@ requirement_refs:
 - FR-015
 planning_base_branch: main
 merge_target_branch: main
-branch_strategy: Implement after WP01; merge to main before WP04 integration.
+branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
 subtasks: [T008, T009, T010, T011, T012]
 history:
 - at: '2026-03-29T15:22:12Z'

@@ -2,7 +2,7 @@
 work_package_id: WP04
 title: 仪表盘 UI（分块、刷新、外链）
 lane: planned
-dependencies: [WP02, WP03]
+dependencies: []
 requirement_refs:
 - FR-006
 - FR-007
@@ -10,7 +10,7 @@ requirement_refs:
 - FR-009
 planning_base_branch: main
 merge_target_branch: main
-branch_strategy: Requires WP02 and WP03 integrated on branch; implement WP04 --base branch containing both.
+branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
 subtasks: [T018, T019, T020, T021, T022]
 history:
 - at: '2026-03-29T15:22:12Z'

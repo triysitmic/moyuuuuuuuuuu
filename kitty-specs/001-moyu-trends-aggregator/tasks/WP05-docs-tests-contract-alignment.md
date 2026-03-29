@@ -2,12 +2,12 @@
 work_package_id: WP05
 title: 文档、测试与契约对齐
 lane: planned
-dependencies: [WP04]
+dependencies: []
 requirement_refs:
 - FR-010
 planning_base_branch: main
 merge_target_branch: main
-branch_strategy: Final polish on main after WP04.
+branch_strategy: Planning artifacts for this feature were generated on main. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into main unless the human explicitly redirects the landing branch.
 subtasks: [T023, T024, T025]
 history:
 - at: '2026-03-29T15:22:12Z'
