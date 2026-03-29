@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { PlatformMark } from "@/components/platform-mark";
 import type { BlockState, TrendItem } from "@/lib/sources/types";
 
 function ItemRow({ item }: { item: TrendItem }) {
@@ -113,12 +114,15 @@ export function TrendBlock({ block, onRefresh, isRefreshing = false }: TrendBloc
     >
       <header className="mb-3 flex flex-wrap items-start justify-between gap-2 border-b border-zinc-100 pb-2 dark:border-zinc-800">
         <div className="min-w-0">
-          <h2
-            id={`block-title-${block.sourceId}`}
-            className="text-base font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
-          >
-            {block.displayName}
-          </h2>
+          <div className="flex items-center gap-2">
+            <PlatformMark sourceId={block.sourceId} />
+            <h2
+              id={`block-title-${block.sourceId}`}
+              className="text-base font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
+            >
+              {block.displayName}
+            </h2>
+          </div>
           {block.dataSourceNote ? (
             <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">{block.dataSourceNote}</p>
           ) : null}
