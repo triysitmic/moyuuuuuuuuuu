@@ -2,7 +2,8 @@
 work_package_id: WP02
 title: 统一平台标识 UI
 lane: planned
-dependencies: []
+dependencies:
+  - WP01
 requirement_refs:
 - FR-004
 - FR-005
